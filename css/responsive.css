@@ -1,0 +1,125 @@
+/* ==========================================================================
+   ELORA — Responsive Design Layer (Mobile-First Breakpoints)
+   ========================================================================== */
+
+@media (min-width: 640px) {
+  .newsletter-form {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .section-header-row {
+    flex-direction: row;
+    align-items: flex-end;
+  }
+
+  .quick-view-grid {
+    grid-template-columns: 1fr 1.05fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-bottom {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+@media (min-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-8) var(--space-6);
+  }
+
+  .category-grid {
+    gap: var(--space-6);
+  }
+
+  .editorial-split {
+    grid-template-columns: 1.08fr 0.92fr;
+    gap: var(--space-12);
+  }
+
+  .studio-preview-grid {
+    grid-template-columns: 0.95fr 1.05fr;
+    gap: var(--space-12);
+  }
+}
+
+@media (min-width: 1024px) {
+  .mobile-menu-btn {
+    display: none;
+  }
+
+  .primary-nav {
+    display: flex;
+  }
+
+  .category-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .product-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .pdp-layout {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: var(--space-12);
+    align-items: start;
+  }
+
+  .pdp-info {
+    position: sticky;
+    top: 96px;
+  }
+
+  .split-summary-layout {
+    grid-template-columns: 1.35fr 0.85fr;
+    gap: var(--space-10);
+    align-items: start;
+  }
+
+  .summary-card-sticky {
+    position: sticky;
+    top: 96px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 639px) {
+  .studio-preview-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .product-card-quick-bar {
+    transform: translateY(0);
+  }
+
+  .back-to-top {
+    bottom: 1rem;
+    left: 1rem;
+  }
+
+  .toast-container {
+    bottom: 1rem;
+    right: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

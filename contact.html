@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact &amp; FAQ — ELORA Women's Fashion</title>
+    <meta name="description" content="Reach ELORA client concierge and browse answers on sizing, shipping, returns, and ordering." />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/responsive.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+
+    <div class="announcement-bar" role="region" aria-label="Announcement">
+      <span>Discover the art of everyday elegance &mdash; Complimentary shipping on orders over PKR 10,000.</span>
+      <button type="button" class="announcement-close" aria-label="Dismiss announcement">&times;</button>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <button type="button" class="mobile-menu-btn" id="mobile-menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+          </button>
+          <nav class="primary-nav" aria-label="Primary Navigation">
+            <a href="./index.html" class="nav-link">Home</a>
+            <a href="./shop.html" class="nav-link">Shop</a>
+            <a href="./shop.html?filter=new-arrivals" class="nav-link">New Arrivals</a>
+            <a href="./collections.html" class="nav-link">Collections</a>
+            <a href="./style-studio.html" class="nav-link">Style Studio</a>
+            <a href="./about.html" class="nav-link">About</a>
+          </nav>
+        </div>
+
+        <a href="./index.html" class="brand-logo">ELORA</a>
+
+        <div class="header-actions">
+          <button type="button" class="icon-btn" id="header-search-btn" aria-label="Search clothing">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
+          </button>
+          <a href="./login.html" class="icon-btn" aria-label="Account">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" /><circle cx="12" cy="7" r="4" /></svg>
+          </a>
+          <a href="./wishlist.html" class="icon-btn" aria-label="Wishlist">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" /></svg>
+            <span class="count-badge is-empty" data-wishlist-count>0</span>
+          </a>
+          <a href="./cart.html" class="icon-btn" aria-label="Shopping Bag">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" /><line x1="3" y1="6" x2="21" y2="6" /><path d="M16 10a4 4 0 0 1-8 0" /></svg>
+            <span class="count-badge is-empty" data-bag-count>0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="page-banner">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <a href="./index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Contact &amp; Support</span>
+          </nav>
+          <span class="kicker">Client Concierge</span>
+          <h1 class="page-title">Contact &amp; Support</h1>
+          <p class="section-subtitle">
+            Questions about sizing, styling, or an order? Reach our atelier team or explore our frequently asked questions below.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="split-summary-layout">
+            <div>
+              <h2 class="section-title" style="font-size:1.75rem; margin-bottom:var(--space-5);">Send Us a Message</h2>
+              <form id="contact-form" novalidate style="display:flex; flex-direction:column; gap:var(--space-4);">
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:var(--space-4);">
+                  <div class="form-group">
+                    <label for="ct-name" class="form-label">Name</label>
+                    <input type="text" id="ct-name" class="form-input" placeholder="Your full name" required />
+                    <span class="form-error"></span>
+                  </div>
+                  <div class="form-group">
+                    <label for="ct-email" class="form-label">Email</label>
+                    <input type="email" id="ct-email" class="form-input" placeholder="you@example.com" required />
+                    <span class="form-error"></span>
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label for="ct-subject" class="form-label">Subject</label>
+                  <input type="text" id="ct-subject" class="form-input" placeholder="Sizing inquiry, styling advice, or order question" required />
+                  <span class="form-error"></span>
+                </div>
+
+                <div class="form-group">
+                  <label for="ct-message" class="form-label">Message</label>
+                  <textarea id="ct-message" rows="5" class="form-textarea" placeholder="How may our atelier assist you?" required></textarea>
+                  <span class="form-error"></span>
+                </div>
+
+                <div id="contact-feedback" class="form-feedback" hidden></div>
+
+                <div>
+                  <button type="submit" class="btn btn-primary">Send Message</button>
+                </div>
+              </form>
+            </div>
+
+            <aside class="summary-card">
+              <span class="kicker">Atelier Details</span>
+              <h3 style="font-size:1.35rem; margin-bottom:var(--space-4);">ELORA Client Services</h3>
+              <div style="display:flex; flex-direction:column; gap:var(--space-4); font-size:0.9rem; color:var(--text-muted);">
+                <div>
+                  <strong style="color:var(--text-espresso); display:block;">Concierge Email</strong>
+                  concierge@elora-atelier.example
+                </div>
+                <div>
+                  <strong style="color:var(--text-espresso); display:block;">Studio Hours</strong>
+                  Monday &ndash; Saturday, 10:00 AM &ndash; 7:00 PM PKT
+                </div>
+                <div>
+                  <strong style="color:var(--text-espresso); display:block;">Atelier Showroom</strong>
+                  24-B Gulberg Boulevard, Lahore
+                </div>
+                <div>
+                  <button type="button" class="btn btn-secondary btn-sm" data-open-size-guide>View Size Guide</button>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section class="section section-beige" id="faq">
+        <div class="container-narrow">
+          <div class="section-header" style="text-align:center; align-items:center;">
+            <span class="kicker">Helpful Answers</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="pdp-accordion" data-faq-accordion style="background:var(--surface-white); padding-inline:var(--space-6); border:1px solid var(--border-hairline);">
+            <div class="accordion-item is-open">
+              <button type="button" class="accordion-trigger" aria-expanded="true">
+                <span>How do I place an order?</span>
+                <span class="faq-symbol">&minus;</span>
+              </button>
+              <div class="accordion-panel">
+                Browse any garment in Shop All or discover tailored matches inside the ELORA Style Studio. Select your size and color on the product page, click "Add to Bag", and proceed to Checkout to complete your simulated prototype order.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How do I select the right size?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="accordion-panel">
+                Every product page includes a Size Guide link showing exact bust, waist, and hip measurements in inches for sizes XS through XL. If you are between sizes, we recommend sizing up for relaxed tailoring.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What are the shipping charges and delivery timelines?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="accordion-panel">
+                Standard nationwide shipping is PKR 350. Orders totaling PKR 10,000 or more automatically receive complimentary shipping in your shopping bag and at checkout.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>What is your returns and exchange policy?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="accordion-panel">
+                Unworn garments with original atelier tags attached may be exchanged within 14 days of delivery. Contact our client concierge with your order reference for assistance.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>Which payment methods are supported?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="accordion-panel">
+                This front-end prototype demonstrates Cash on Delivery (COD) and a display-only Bank Transfer selection at checkout. No real payments are processed.
+              </div>
+            </div>
+
+            <div class="accordion-item">
+              <button type="button" class="accordion-trigger" aria-expanded="false">
+                <span>How can I contact customer support?</span>
+                <span class="faq-symbol">+</span>
+              </button>
+              <div class="accordion-panel">
+                Use the contact form above or reach out Monday through Saturday, 10:00 AM &ndash; 7:00 PM PKT via our concierge email.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="./index.html" class="footer-brand-logo">ELORA</a>
+            <p class="footer-brand-desc">
+              Fashion is not just what you wear. It is how you express yourself. Timeless women's clothing crafted with quiet sophistication.
+            </p>
+            <div class="social-row">
+              <a href="./index.html#newsletter" class="social-link">Instagram</a>
+              <a href="./index.html#newsletter" class="social-link">Pinterest</a>
+              <a href="./index.html#newsletter" class="social-link">TikTok</a>
+            </div>
+          </div>
+          <div>
+            <h3 class="footer-heading">Explore</h3>
+            <ul class="footer-links">
+              <li><a href="./shop.html">Shop All</a></li>
+              <li><a href="./shop.html?filter=new-arrivals">New Arrivals</a></li>
+              <li><a href="./collections.html">Collections</a></li>
+              <li><a href="./style-studio.html">ELORA Style Studio</a></li>
+              <li><a href="./about.html">About ELORA</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Client Care</h3>
+            <ul class="footer-links">
+              <li><a href="./contact.html">Contact Us</a></li>
+              <li><a href="./contact.html#faq">Frequently Asked Questions</a></li>
+              <li><button type="button" data-open-size-guide style="color:var(--text-muted); font-size:var(--fs-sm);">Size Guide</button></li>
+              <li><a href="./contact.html#faq">Shipping &amp; Returns</a></li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="footer-heading">Your Atelier</h3>
+            <ul class="footer-links">
+              <li><a href="./login.html">Sign In / Register</a></li>
+              <li><a href="./wishlist.html">Saved Wishlist</a></li>
+              <li><a href="./cart.html">Shopping Bag</a></li>
+              <li><a href="./index.html#newsletter">Join Newsletter</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>&copy; 2026 ELORA Women's Atelier. All rights reserved.</span>
+          <span>Front-End E-Commerce Prototype &middot; Prices in PKR</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./js/main.js"></script>
+    <script type="module" src="./js/contact.js"></script>
+  </body>
+</html>
